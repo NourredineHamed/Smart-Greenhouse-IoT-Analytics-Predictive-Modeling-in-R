@@ -1,0 +1,16 @@
+# R & RStudio
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+R_lib/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Personal / non-code notes
+CV_Project_Descriptions.md
